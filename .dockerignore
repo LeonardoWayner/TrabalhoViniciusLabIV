@@ -1,0 +1,12 @@
+.git
+.vscode
+.idea
+.tools
+target
+docs
+database
+assets
+index.html
+script.js
+styles.css
+*.log
