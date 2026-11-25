@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="FlaStore">
+  <rect width="48" height="48" rx="12" fill="#b5121b"/>
+  <rect x="16" y="10" width="16" height="13" rx="2.5" fill="#ffffff"/>
+  <rect x="22.5" y="10" width="3" height="5" fill="#b5121b"/>
+  <rect x="7" y="25" width="16" height="13" rx="2.5" fill="#151515"/>
+  <rect x="13.5" y="25" width="3" height="5" fill="#b5121b"/>
+  <rect x="25" y="25" width="16" height="13" rx="2.5" fill="#ffffff"/>
+  <rect x="31.5" y="25" width="3" height="5" fill="#b5121b"/>
+</svg>

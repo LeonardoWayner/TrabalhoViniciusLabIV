@@ -5,22 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Detalhes | FlaStore Controle</title>
     <link rel="stylesheet" th:href="@{/css/style.css}" />
+    <link rel="icon" type="image/svg+xml" th:href="@{/img/logo.svg}" />
   </head>
   <body>
-    <header class="topo">
-      <div class="container barra-topo">
-        <a class="marca" th:href="@{/}">FlaStore Controle</a>
-        <nav class="menu" aria-label="Menu principal">
-          <a th:href="@{/}">Início</a>
-          <a th:href="@{/produtos}">Produtos</a>
-          <a th:href="@{/produtos/novo}">Cadastro</a>
-          <a th:href="@{/fornecedores}">Fornecedores</a>
-          <a th:href="@{/entradas}">Entradas</a>
-          <a th:href="@{/saidas}">Saídas</a>
-          <form th:action="@{/sair}" method="post"><button type="submit">Sair</button></form>
-        </nav>
-      </div>
-    </header>
+    <th:block th:replace="~{fragments/menu :: menu}"></th:block>
 
     <main class="container">
       <section class="titulo-pagina">

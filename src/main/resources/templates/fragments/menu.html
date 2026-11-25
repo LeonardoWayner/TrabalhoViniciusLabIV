@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <th:block th:fragment="menu">
+      <header class="topo">
+        <div class="container barra-topo">
+          <button class="botao-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-controls="menuLateral" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <a class="marca" th:href="@{/}">
+            <img th:src="@{/img/logo.svg}" alt="" width="36" height="36" />
+            <span class="marca-texto">FlaStore<small>Controle de estoque</small></span>
+          </a>
+        </div>
+      </header>
+
+      <div class="fundo-menu" id="fundoMenu"></div>
+
+      <aside class="menu-lateral" id="menuLateral" aria-label="Menu principal">
+        <div class="menu-lateral-topo">
+          <a class="marca" th:href="@{/}">
+            <img th:src="@{/img/logo.svg}" alt="" width="36" height="36" />
+            <span class="marca-texto">FlaStore<small>Controle de estoque</small></span>
+          </a>
+          <button class="fechar-menu" id="fecharMenu" type="button" aria-label="Fechar menu">&times;</button>
+        </div>
+
+        <nav class="menu">
+          <a th:href="@{/}">
+            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8" /><path d="M5 10v10h14V10" /></svg>
+            Início
+          </a>
+          <a th:href="@{/produtos}">
+            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12" /><path d="M4 6h.01M4 12h.01M4 18h.01" /></svg>
+            Consultar produtos
+          </a>
+
+          <details class="grupo-menu">
+            <summary>
+              <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M12 8v8M8 12h8" /></svg>
+              Cadastro
+            </summary>
+            <div class="submenu">
+              <a th:href="@{/produtos/novo}">Produtos</a>
+              <a th:href="@{/fornecedores}">Fornecedores</a>
+            </div>
+          </details>
+
+          <details class="grupo-menu">
+            <summary>
+              <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4L3 8l4 4" /><path d="M3 8h14" /><path d="M17 12l4 4-4 4" /><path d="M21 16H7" /></svg>
+              Rotatividade do estoque
+            </summary>
+            <div class="submenu">
+              <a th:href="@{/entradas}">Entradas</a>
+              <a th:href="@{/saidas}">Saídas</a>
+            </div>
+          </details>
+        </nav>
+
+        <form class="menu-sair" th:action="@{/sair}" method="post">
+          <button type="submit">
+            <svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /><path d="M16 17l5-5-5-5" /><path d="M21 12H9" /></svg>
+            Sair
+          </button>
+        </form>
+      </aside>
+    </th:block>
+  </body>
+</html>
